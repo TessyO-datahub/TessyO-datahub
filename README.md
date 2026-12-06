@@ -3,7 +3,7 @@
 ## About Me
 
 I'm a Data Analyst and Scientific Research Professional passionate about transforming data into actionable insights. With a background in Microbiology and experience in scientific research, water quality monitoring, and healthcare, I bring a strong analytical and problem-solving mindset to every project. 
-My experience working as a Scientific Technician at the Department of Water and Sanitation and as a Microbiologist in the pharmaceutical industry has strengthened my ability to work with complex datasets, perform detailed investigations, and communicate evidence-based findings. Currently, I'm focused on applying those same analytical skills to data analytics through Python, SQL, Excel, Power BI, and Tableau.
+My experience working as a Scientific Technician at the Department of Water and Sanitation and as a Microbiologist in the pharmaceutical industry has strengthened my ability to work with complex datasets, perform detailed investigations, and communicate evidence-based findings. Currently, I'm focused on applying those same analytical skills to data analytics through Python, SQL, Excel, and Power BI.
 
 
 #### What I'm Working On
@@ -17,23 +17,23 @@ My experience working as a Scientific Technician at the Department of Water and 
 
 #### Skills & Tools
 
-- Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly)
+- Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly, Dash, and Streamlit)
 - SQL (MySQL, PostgreSQL, and BigQuery)
-- Excel and Google Sheets
-- Power BI and Tableau
+- Excel and Google Sheets (XLOOKUP, PivotTables, and Logical Statements)
+- Power BI and Tableau (Power Query, DAX, Measures, Data Modelling, Star Schema, and Data Visualization)
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
 - Extract, Transform, and Load (ETL)
 - Dashboard Development
-- Statistical Analysis
+- Statistical Analysis (A/B Testing, Hypothesis Testing, Descriptive statistics, and Diagnostic statistics) 
 
-My goal is to leverage data to help organizations make informed, evidence-based decisions.
+My goal is to leverage data to help businesses and organizations make informed, evidence-based decisions.
 
 ## Technical Skills
 
 ### Data Analytics
 
-- Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly)
+- Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly, Dash, and Streamlit)
 - SQL
 - Excel
 - Power BI
@@ -86,6 +86,7 @@ Performed sales and profitability analysis on Superstore data using data visuali
 
 - LinkedIn: [(https://www.linkedin.com/in/tessyodiley/)]
 - Email: [totessyodiley@gmail.com]
+- Data Tutor: [(https://datatutoracademy.netlify.app/)] 
 
 
 ## Fun Fact
