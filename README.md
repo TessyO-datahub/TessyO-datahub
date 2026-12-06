@@ -84,9 +84,10 @@ Performed sales and profitability analysis on Superstore data using data visuali
 
 ## Connect With Me
 
-- LinkedIn: [(https://www.linkedin.com/in/tessyodiley/)]
+- LinkedIn: [https://www.linkedin.com/in/tessyodiley/]
 - Email: [totessyodiley@gmail.com]
-- Data Tutor: [(https://datatutoracademy.netlify.app/)] 
+- Upwork: [https://www.upwork.com/freelancers/~01c0820303eb8987e4]
+- Data Tutor: [https://datatutoracademy.netlify.app/] 
 
 
 ## Fun Fact
