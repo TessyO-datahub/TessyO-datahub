@@ -81,6 +81,7 @@ Performed sales and profitability analysis on Superstore data using data visuali
 - Advanced SQL and Python
 - Database management
 - Data Governance and Ethics
+- Generative AI for Data Analytics
 
 ## Connect With Me
 
